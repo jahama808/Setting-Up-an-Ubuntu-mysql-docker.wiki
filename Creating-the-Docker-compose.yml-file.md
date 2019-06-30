@@ -1,1 +1,6 @@
-# What we want the final product to be:
+## Defining what we want
+
+```
+code
+code
+```
